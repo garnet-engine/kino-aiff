@@ -180,7 +180,7 @@ module Kino::AIFF
     end
 
     private def compute_total_frames(comm_frames : Int64, ssnd_payload_bytes : Int64) : Int64?
-      return nil if comm_frames == 0 && ssnd_payload_bytes == 0
+      return if comm_frames == 0 && ssnd_payload_bytes == 0
       payload_frames = ssnd_payload_bytes // @frame_bytes
       if offset = @data_offset
         @io.seek(0, IO::Seek::End)
