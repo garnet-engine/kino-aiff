@@ -1,0 +1,11 @@
+name: kino-aiff
+version: 0.1.0
+
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
+
+description: Pure-Crystal streaming AIFF, AIFF-C, and Apple CAF audio encoder and decoder over Crystal IO streams
+
+crystal: ">= 1.19.1"
+
+license: MIT
