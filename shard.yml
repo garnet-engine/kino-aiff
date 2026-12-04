@@ -9,3 +9,8 @@ description: Pure-Crystal streaming AIFF, AIFF-C, and Apple CAF audio encoder an
 crystal: ">= 1.19.1"
 
 license: MIT
+
+dependencies:
+  kino-pcm:
+    github: garnet-engine/kino-pcm
+    branch: main

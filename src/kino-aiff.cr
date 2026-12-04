@@ -1,5 +1,5 @@
 require "./kino-aiff/ieee80"
-require "./kino-aiff/g711"
+require "kino-pcm"
 require "./kino-aiff/aiff_decoder"
 require "./kino-aiff/aiff_encoder"
 require "./kino-aiff/caf_decoder"

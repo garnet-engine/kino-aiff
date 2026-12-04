@@ -129,9 +129,9 @@ module Kino::CAF
         when SampleFormat::Float32
           be.encode(sample, dst[off, 4])
         when SampleFormat::ALaw
-          dst[off] = Kino::AIFF::G711.encode_alaw(sample)
+          dst[off] = ::Kino::PCM::G711.encode_alaw(sample)
         when SampleFormat::ULaw
-          dst[off] = Kino::AIFF::G711.encode_ulaw(sample)
+          dst[off] = ::Kino::PCM::G711.encode_ulaw(sample)
         end
       end
     end

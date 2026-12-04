@@ -207,8 +207,8 @@ module Kino::CAF
       when Coding::Float32LE then finite_f32(IO::ByteFormat::LittleEndian.decode(Float32, src[off, 4]))
       when Coding::Float64BE then finite_f64(IO::ByteFormat::BigEndian.decode(Float64, src[off, 8]))
       when Coding::Float64LE then finite_f64(IO::ByteFormat::LittleEndian.decode(Float64, src[off, 8]))
-      when Coding::ULaw      then Kino::AIFF::G711.decode_ulaw(src[off])
-      when Coding::ALaw      then Kino::AIFF::G711.decode_alaw(src[off])
+      when Coding::ULaw      then ::Kino::PCM::G711.decode_ulaw(src[off])
+      when Coding::ALaw      then ::Kino::PCM::G711.decode_alaw(src[off])
       else                        0.0_f32
       end
     end
