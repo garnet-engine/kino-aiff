@@ -213,8 +213,8 @@ module Kino::AIFF
       when Coding::Unsigned8 then (src[off].to_i32 - 128) / 128.0_f32
       when Coding::Float32BE then decode_float32_be(src, off)
       when Coding::Float64BE then decode_float64_be(src, off)
-      when Coding::ULaw      then G711.decode_ulaw(src[off])
-      when Coding::ALaw      then G711.decode_alaw(src[off])
+      when Coding::ULaw      then ::Kino::PCM::G711.decode_ulaw(src[off])
+      when Coding::ALaw      then ::Kino::PCM::G711.decode_alaw(src[off])
       else                        0.0_f32
       end
     end
